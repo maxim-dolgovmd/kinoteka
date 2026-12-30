@@ -1,0 +1,46 @@
+// app global css
+
+.page-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.title-card {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  overflow: hidden;
+
+  &:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+  }
+}
+
+// бейджи статуса и оценки: одинаковая высота, иконка по центру текста
+.title-badge {
+  min-height: 24px;
+  padding: 4px 8px;
+  font-size: 12px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.badge-row {
+  gap: 8px;
+}
+
+.login-bg {
+  background: linear-gradient(135deg, $primary 0%, $accent 100%);
+}
+
+// в тёмной теме чуть выделяем границы карточек
+.body--dark .q-card--bordered {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .title-card,
+  .title-card:hover {
+    transition: none;
+    transform: none;
+  }
+}
